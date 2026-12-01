@@ -1,0 +1,179 @@
+
+/* ===== ORIGINAL WEDDING BACKGROUND IMAGE ===== */
+body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+        linear-gradient(
+            rgba(15, 23, 42, 0.65),
+            rgba(15, 23, 42, 0.65)
+        ),
+        url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #ffffff;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #172554;
+    padding: 18px 0;
+    border-bottom: 2px solid #d4af37;
+}
+
+.navbar-brand {
+    color: #f5d77b !important;
+    font-weight: 700;
+    font-size: 23px;
+}
+
+/* ===== ONLY INSIDE FRONTEND CARDS ===== */
+.card {
+    background: #fff1d6;
+    color: #351522;
+    border: 2px solid #d4af37;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.card-body {
+    background: #fff1d6;
+    padding: 28px;
+}
+
+/* ===== FORM HEADINGS ===== */
+.card h4 {
+    color: #681d37;
+    font-weight: 700;
+    border-bottom: 2px solid #d4af37;
+    padding-bottom: 12px;
+    margin-bottom: 22px;
+}
+
+/* ===== LABELS ===== */
+.form-label {
+    color: #53182d;
+    font-weight: 700;
+}
+
+/* ===== INPUT FIELDS ===== */
+.form-control,
+.form-select {
+    background: #ffffff;
+    color: #351522;
+    border: 1.5px solid #c69b35;
+    border-radius: 9px;
+    min-height: 46px;
+    padding: 11px 13px;
+    font-size: 15px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: #ffffff;
+    border-color: #8b2148;
+    box-shadow: 0 0 0 3px rgba(139, 33, 72, 0.15);
+    color: #351522;
+}
+
+.form-control::placeholder {
+    color: #927d80;
+}
+
+/* ===== AUTOMATIC RENT FIELD ===== */
+.form-control[readonly] {
+    background: #f1dfad;
+    color: #681d37;
+    font-weight: 700;
+}
+
+/* ===== SAVE BUTTON ===== */
+.btn-primary {
+    background: #681d37;
+    color: #ffffff;
+    border: 1px solid #d4af37;
+    border-radius: 9px;
+    padding: 11px 25px;
+    font-weight: 700;
+}
+
+.btn-primary:hover {
+    background: #92294e;
+    color: #ffffff;
+}
+
+/* ===== CLEAR BUTTON ===== */
+.btn-outline-secondary {
+    color: #681d37;
+    border: 1.5px solid #8b2148;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.btn-outline-secondary:hover {
+    background: #681d37;
+    color: #ffffff;
+}
+
+/* ===== SHOW ALL BUTTON ===== */
+.btn-outline-primary {
+    color: #681d37;
+    border-color: #8b2148;
+    font-weight: 600;
+}
+
+.btn-outline-primary:hover {
+    background: #681d37;
+    color: #ffffff;
+}
+
+/* ===== TABLE ===== */
+.table {
+    background: #fff1d6;
+    color: #351522;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background: #681d37;
+    color: #f5d77b;
+    padding: 14px;
+    border: none;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    background: #fffaf0;
+    color: #351522;
+    padding: 13px;
+    border-color: #eadbbd;
+}
+
+.table-hover tbody tr:hover td {
+    background: #f8edcf;
+}
+
+/* ===== ALERTS ===== */
+.alert {
+    border-radius: 10px;
+}
+
+/* ===== MOBILE VIEW ===== */
+@media (max-width: 768px) {
+    .card-body {
+        padding: 18px;
+    }
+
+    .navbar-brand {
+        font-size: 18px;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+}
